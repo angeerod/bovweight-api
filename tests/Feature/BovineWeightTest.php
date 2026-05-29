@@ -10,7 +10,7 @@ class BovineWeightTest extends TestCase
     {
         $response = $this->getJson('/api/health');
 
-        $response->assertStatus(200)
+        $response->assertStatus(999) // intentionally broken for branch protection demo
                  ->assertJson(['status' => 'ok']);
     }
 
